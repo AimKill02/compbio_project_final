@@ -1,0 +1,15 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+
+# Trained models
+*.joblib
+*.pkl
+
+# Downloaded datasets
+data/
+datasets/
+
+# Temporary files
+.cache/
