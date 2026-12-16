@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+seaborn>=0.13
+scikit-learn
+genomic-benchmarks
+torch
+joblib
+Jinja2
