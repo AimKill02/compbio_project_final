@@ -7,3 +7,4 @@ genomic-benchmarks
 torch
 joblib
 Jinja2
+scipy
